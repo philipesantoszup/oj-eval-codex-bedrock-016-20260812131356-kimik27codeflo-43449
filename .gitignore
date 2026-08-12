@@ -1,0 +1,11 @@
+CMakeFiles/
+CMakeCache.txt
+code
+Makefile
+cmake_install.cmake
+*.o
+*.a
+*.so
+*.out
+bptree.db
+*.db
